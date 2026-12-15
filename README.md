@@ -11,6 +11,7 @@ Repository for the low-cost remotely operated vehicle (ROV): ESP32-S3 firmware, 
 - hardware: PCB files and STL models used for the printed assembly.
 - data: an illustrative telemetry sample and archived experimental logs grouped by propeller and pilot run.
 - docs/evidencia: PCB, design, and selected operational evidence videos.
+- anexos: thesis supplementary PDFs (electrical schematic and full FEA report) and direct index to the full-resolution validation videos in the [`anexos-tesis-2026`](https://github.com/JhonataN777B/Tesis_submarino/releases/tag/anexos-tesis-2026) release.
 
 ## Current integration
 
